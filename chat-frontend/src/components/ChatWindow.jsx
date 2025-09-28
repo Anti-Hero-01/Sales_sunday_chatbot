@@ -6,7 +6,8 @@ const ChatWindow = ({ userType, wsUrl }) => {
   const ws = useRef(null);
 
   useEffect(() => {
-    // Connect WebSocket
+
+    // Connect to WebSocket
     ws.current = new WebSocket(wsUrl);
 
     ws.current.onmessage = (event) => {
